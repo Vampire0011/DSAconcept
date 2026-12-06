@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-
+//pass by value
 int add(int a, int b) {
     int c = a + b;
     return c;
